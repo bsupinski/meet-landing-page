@@ -42,7 +42,7 @@ h2 {
   font-size: 2rem;
   color: var(--color-slate-900);
   line-height: 110%;
-  font-weight: 900;
+  font-weight: bold;
 }
 
 p {
@@ -76,7 +76,7 @@ footer p {
 
 .number {
   font-weight: 900;
-  color: var(--color-slate-300);
+  color: var(--color-slate-600);
 }
 
 /* Layout */
@@ -116,6 +116,7 @@ header {
 .hero_image-mobile {
   margin-block-end: 3rem;
   width: 110%;
+  max-width: 60rem;
 }
 
 .hero_image-mobile img {
@@ -132,7 +133,10 @@ header {
 }
 
 .btn_wrapper {
-  display: grid;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   gap: 1rem;
 }
 
@@ -152,6 +156,13 @@ header {
     width: 100%;
   }
 
+  .hero_image-left {
+    transform: translateX(-4rem);
+  }
+
+  .hero_image-right {
+    transform: translateX(4rem);
+  }
   .hero_info {
     min-width: 100%;
     grid-column: 2/3;
@@ -159,7 +170,7 @@ header {
   }
 
   .btn_wrapper {
-    display: flex;
+    flex-direction: row;
   }
 }
 
@@ -228,6 +239,7 @@ footer {
 .footer-wrapper {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 1.5rem;
   width: 85%;
   max-width: 449px;
@@ -250,21 +262,20 @@ footer {
   .footer-wrapper {
     flex-direction: row;
     align-items: flex-start;
-    justify-content: space-between;
+    justify-content: space-evenly;
     max-width: 1120px;
 
     text-align: start;
 
     & h2 {
-      max-width: 400px;
+      max-width: 350px;
     }
 
     & p {
-      max-width: 355px;
+      max-width: 350px;
     }
 
-    & .btn {
-      margin: 0;
+    &.btn {
       margin-inline-start: auto;
     }
   }
@@ -283,7 +294,7 @@ footer {
   border-radius: 1.4rem;
   padding-block: 1rem;
   padding-inline: 2.5rem;
-  margin-inline: auto;
+  width: fit-content;
 }
 
 .btn-cool {
